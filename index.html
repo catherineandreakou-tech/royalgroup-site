@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Group of Companies</title>
+<meta name="description" content="Royal Group of Companies – development, construction, luxury building, brokerage, residential management and visualisation in Athens and the Athens Riviera.">
+<link rel="icon" href="img/mono.png?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Lato:wght@300;400;700&family=Noto+Serif+Display:ital,wght@0,300;0,400;1,300&family=Noto+Sans:wght@300;400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Serif+SC:wght@400;500&family=Noto+Sans+SC:wght@300;400;700&family=Frank+Ruhl+Libre:wght@300;400;500&family=Heebo:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FCFBF8; --white:#FFFFFF; --stone:#F4EFE6; --sand:#EDE5D6; --ivory:#FFFDF8;
+  --ink:#1C1A16; --text:#2B2721; --muted:#544C40; --gold:#94701F; --gold-2:#D6A940; --gold-soft:#EEDCAA;
+  --foil:linear-gradient(115deg,#8E6418 0%,#BC8E2E 16%,#D6A940 30%,#FCEDBE 39%,#E9C35C 48%,#BC8E2E 60%,#E3BC5E 74%,#FFFAE8 84%,#B08326 100%);
+  --foil-text:linear-gradient(100deg,#946914 0%,#C3922C 20%,#E4BC58 38%,#F0D27E 46%,#C99A34 60%,#E2B852 78%,#A57A22 100%);
+  --foil-v:linear-gradient(180deg,#FCEDBE 0%,#E9C35C 32%,#B08326 60%,#D6A940 80%,#FAE6A8 100%); --line:#E4DBCA;
+  --gilt:linear-gradient(90deg,transparent,#D6A940 18%,#FFF6DA 50%,#D6A940 82%,transparent);
+  --caps:"Marcellus","Times New Roman",serif;
+  --script:"Pinyon Script",cursive;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Lato","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --gutter:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.75 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+::selection{background:#EADBB8;color:var(--ink)}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--gutter)}
+.eyebrow{font:700 12px/1.4 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.rule{width:84px;height:1px;background:var(--foil);border:0;margin:0}
+.caps{font-family:var(--caps);text-transform:uppercase;letter-spacing:.06em;line-height:1.12;font-weight:400;color:var(--ink)}
+.g{background:var(--foil-text);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:foil 9s ease-in-out infinite alternate}
+@keyframes foil{from{background-position:0% 0}to{background-position:100% 0}}
+.script{font-family:var(--script);text-transform:none;letter-spacing:0;font-weight:400}
+.lede{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(22px,2.1vw,28px);line-height:1.5;color:var(--muted);margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:58px;padding:16px 36px;font:600 13.5px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;text-align:center;border:1px solid var(--gold);cursor:pointer;transition:background .4s,color .4s,border-color .4s}
+.btn.solid{position:relative;overflow:hidden;background:linear-gradient(135deg,#A57A22 0%,#CFA03E 42%,#F2D489 52%,#C29434 62%,#A97C24 100%);border-color:#B08326;color:#fff;text-shadow:0 1px 1px rgba(60,40,10,.35)}
+.btn.solid::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,248,230,.45) 50%,transparent 65%) -150% 0/250% 100% no-repeat;transition:background-position 1.1s var(--ease)}
+.btn.solid:hover::after{background-position:150% 0}
+.btn.line{background:rgba(255,255,255,.6);color:var(--gold);border-color:#C9993C}
+.btn.line:hover{background:var(--gold);color:#fff}
+.arrow{width:34px;height:10px;flex:none;transition:transform .5s var(--ease)}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:30;background:rgba(252,251,248,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .5s,box-shadow .5s}
+.top.scrolled{border-bottom-color:var(--line);box-shadow:0 20px 40px -40px rgba(70,52,20,.4)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:124px;transition:min-height .5s var(--ease)}
+.top.scrolled .wrap{min-height:90px}
+.brand{display:block;text-decoration:none;position:relative;flex:none}
+.brand img{height:88px;width:auto;transition:height .5s var(--ease)}
+.top.scrolled .brand img{height:64px}
+nav.menu{display:flex;align-items:center;gap:clamp(22px,3vw,48px)}
+nav.menu a{font:500 13.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding-block:14px;position:relative}
+nav.menu a::after{content:"";position:absolute;inset-inline:0;bottom:6px;height:1px;background:var(--foil);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+nav.menu a:hover{color:var(--gold)}nav.menu a:hover::after{transform:scaleX(1)}
+@media (max-width:860px){.top .wrap,.top.scrolled .wrap{min-height:74px}.brand img,.top.scrolled .brand img{height:50px}nav.menu{gap:16px}nav.menu a{font-size:11.5px;letter-spacing:.1em}.hide-sm{display:none}}
+
+@media (min-width:861px) and (max-width:1200px){.brand img{height:62px}.top.scrolled .brand img{height:54px}nav.menu{gap:18px}nav.menu a{font-size:12px;letter-spacing:.1em}}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--white);min-height:calc(100vh - 124px);min-height:calc(100svh - 124px);display:grid;align-items:center}
+.hero .media{position:absolute;inset:0 0 0 30%;overflow:hidden}
+.hero .media .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.8s var(--ease)}
+.hero .media .slide.on{opacity:1}
+.hero .media .slide img{width:100%;height:100%;object-fit:cover;object-position:55% 45%}
+.hero .media .slide.on img{animation:drift 14s ease-out both;transform-origin:60% 50%}
+.hero .media .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-inline-start:28%}
+.hero .media .duo img:first-child{object-position:42% 50%}.hero .media .duo img:last-child{object-position:50% 62%}
+@keyframes drift{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,253,248,1) 0%,rgba(255,253,248,.97) 30%,rgba(255,253,248,.6) 44%,rgba(255,253,248,0) 60%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;z-index:1;background:linear-gradient(0deg,rgba(252,251,248,.9),rgba(252,251,248,0))}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:70px 170px}
+.hero-copy{max-width:600px;display:grid;gap:30px;justify-items:start}
+.hero h1{font-size:clamp(44px,5.6vw,86px);margin:0}
+.hero h1 span{display:block}
+.hero .actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:92px;transform:translateX(-50%);display:grid;justify-items:center;gap:10px;font:600 10.5px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.scroll-cue i{width:1px;height:46px;background:linear-gradient(180deg,var(--gold),transparent);animation:cue 2.4s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:900px){
+ .hero{min-height:auto;align-items:end}
+ .hero .media{position:relative;inset:auto;height:56vh;width:100%;align-self:stretch}
+ .hero .media .duo{padding-inline-start:0;gap:8px}
+ .hero::before{display:none}.hero::after{display:none}
+ .hero{display:flex;flex-direction:column}
+ .hero .wrap{padding-block:40px 56px}
+ .figures{margin-top:0}
+ .scroll-cue{display:none}
+}
+
+
+/* ---------- welcome title ---------- */
+.welcome{margin:0;display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:.1em;font-weight:400}
+.welcome .w1{font-family:var(--script);font-size:clamp(40px,5.4vw,80px);line-height:1.1;color:var(--ink);padding:0 .1em .05em 0}
+.welcome .w2{font-family:var(--caps);font-size:clamp(66px,8.6vw,136px);line-height:.95;letter-spacing:.16em;margin-inline-end:-.16em;white-space:nowrap}
+.welcome .w3{font-family:var(--caps);font-size:clamp(13px,1.45vw,21px);letter-spacing:.34em;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center}
+.welcome .w3::after{content:"";margin-inline-start:.6em;width:clamp(24px,3vw,48px);height:1px;background:var(--foil)}
+.welcome .ch{display:inline-block;background:var(--foil-text);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.welcome.anim .ch{opacity:0;transform:translateY(.35em) scale(.96);filter:blur(10px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease)}
+.welcome.anim .ch.in{opacity:1;transform:none;filter:none}
+.welcome.anim .w1{opacity:0;transform:translateY(10px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.welcome.anim.go .w1{opacity:1;transform:none}
+.hero .later{transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.hero.wait .later{opacity:0;transform:translateY(14px)}
+:lang(ar) .welcome .w1,:lang(zh) .welcome .w1,:lang(el) .welcome .w1,:lang(ru) .welcome .w1{font-size:clamp(26px,2.6vw,40px);font-style:normal}
+:lang(ar) .welcome .w2,:lang(zh) .welcome .w2,:lang(ar) .welcome .w3,:lang(zh) .welcome .w3{font-family:"Marcellus",serif}
+:lang(el) .welcome .w2,:lang(ru) .welcome .w2,:lang(el) .welcome .w3,:lang(ru) .welcome .w3{font-family:"Marcellus",serif}
+[dir=rtl] .welcome{justify-items:start}
+[dir=rtl] .welcome .w2,[dir=rtl] .welcome .w3{direction:ltr}
+@media (max-width:600px){.welcome .w1{font-size:42px}.welcome .w2{font-size:clamp(54px,16vw,72px)}.welcome .w3{font-size:12px;letter-spacing:.24em}.welcome .w3::after{display:none}}
+.hero-copy{grid-template-columns:minmax(0,1fr)}
+.hero-copy>*{max-width:100%}
+@media (max-width:480px){nav.menu{display:none}.lang{margin-inline-start:auto}}
+@media (max-width:380px){.brand img,.top.scrolled .brand img{height:44px}.welcome .w2{font-size:15.5vw;letter-spacing:.12em}.welcome .w3{font-size:10.5px;letter-spacing:.16em}.welcome .w1{font-size:32px;white-space:normal;max-width:100%}.hero .eyebrow{letter-spacing:.14em}.fig{padding:26px 8px}.fig span{font-size:10.5px;letter-spacing:.06em;overflow-wrap:anywhere}.figures .panel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* ---------- figures ---------- */
+.figures{position:relative;z-index:5;margin-top:-64px}
+.figures .panel{background:var(--white);border:1px solid var(--line);box-shadow:0 40px 80px -50px rgba(70,52,20,.4);display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.figures .panel::before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:var(--gilt)}
+.fig{padding:38px 22px;text-align:center;display:grid;gap:10px;border-inline-start:1px solid var(--line)}
+.fig:first-child{border-inline-start:0}
+.fig b{font:400 clamp(34px,3.2vw,48px)/1 var(--caps);background:var(--foil-v);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:lining-nums}
+.fig span{font:600 11.5px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+@media (max-width:900px){.figures{margin-top:0}}
+@media (max-width:760px){.figures .panel{grid-template-columns:1fr 1fr}.fig:nth-child(3){border-inline-start:0}.fig:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{padding:clamp(100px,12vw,170px) 0;position:relative}
+.head{display:grid;justify-items:center;text-align:center;gap:24px;margin-bottom:clamp(56px,7vw,100px)}
+.head h2{font-size:clamp(36px,4.2vw,60px);margin:0}
+
+/* ---------- philosophy ---------- */
+.philo .cols{display:block;max-width:860px;text-align:center}
+.philo .text{justify-items:center!important}
+.philo p{margin-inline:auto}
+.philo .emblem{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--stone);box-shadow:0 60px 100px -60px rgba(70,52,20,.55)}
+.philo .emblem::before{content:"";position:absolute;inset:18px;border:1px solid rgba(255,250,235,.75);z-index:1;pointer-events:none}
+.philo .emblem img{width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.philo .text{display:grid;gap:28px;justify-items:start}
+.philo h2{font-size:clamp(32px,3.6vw,52px);margin:0}
+.philo p{margin:0;color:var(--muted);max-width:56ch}
+.philo .sig{font-size:clamp(52px,5.4vw,74px);line-height:1.15;padding:0 .12em .1em 0}
+@media (max-width:900px){.philo .cols{grid-template-columns:1fr}.philo .emblem{max-width:420px;width:100%;margin:0 auto}}
+
+.companies{background:var(--white)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* ---------- companies: logo tiles ---------- */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.tiles{grid-template-columns:1fr;gap:20px}}
+.tile{position:relative;display:grid;place-items:center;aspect-ratio:4/3;background:radial-gradient(120% 100% at 50% 0%,#FFFFFF 0%,#FDFBF6 70%,#F8F2E6 100%);border:1px solid var(--line);text-decoration:none;overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .6s}
+.tile::before{content:"";position:absolute;inset:14px;border:1px solid rgba(214,169,64,.28);pointer-events:none;transition:inset .6s var(--ease),border-color .6s}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,248,226,.7) 50%,transparent 60%) -160% 0/250% 100% no-repeat;pointer-events:none;transition:background-position 1.4s var(--ease)}
+.tile img{max-width:74%;max-height:60%;width:auto;height:auto;object-fit:contain;transition:transform .8s var(--ease)}
+.tile .visit{position:absolute;left:0;right:0;bottom:24px;display:flex;justify-content:center;align-items:center;gap:12px;font:700 11.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s var(--ease)}
+.tile:hover,.tile:focus-visible{transform:translateY(-6px);box-shadow:0 40px 70px -45px rgba(120,85,20,.55);border-color:var(--gold-soft)}
+.tile:hover::before,.tile:focus-visible::before{inset:10px;border-color:rgba(214,169,64,.6)}
+.tile:hover::after{background-position:160% 0}
+.tile:hover img{transform:scale(1.04) translateY(-8px)}
+.tile:hover .visit,.tile:focus-visible .visit{opacity:1;transform:none}
+@media (hover:none){.tile .visit{opacity:1;transform:none}.tile img{transform:translateY(-8px)}}
+/* ---------- interlude ---------- */
+.interlude{min-height:clamp(420px,62vh,640px);display:grid;place-items:center;text-align:center;background:radial-gradient(90% 120% at 50% 0%,#FFFFFF 0%,#F7F0E2 65%,#F1E6D1 100%);overflow:hidden;padding:0;border-block:1px solid var(--line)}
+.interlude::before{content:"";position:absolute;inset:clamp(14px,2vw,26px);border:1px solid rgba(214,169,64,.35);pointer-events:none}
+.interlude .wrap{position:relative;display:grid;justify-items:center;gap:28px}
+.interlude .mono{width:96px;height:auto;filter:drop-shadow(0 6px 10px rgba(120,85,20,.25))}
+.interlude p{margin:0;font:italic 300 clamp(34px,4.6vw,66px)/1.18 var(--serif);color:var(--ink);max-width:22ch}
+.interlude small{font:700 12px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- headquarters ---------- */
+.hq{background:var(--white)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,15vw,230px);grid-auto-flow:dense;gap:16px}
+.gallery .ph{position:relative;padding:0;border:0;background:var(--stone);overflow:hidden;cursor:zoom-in;display:block}
+.gallery .ph.w2{grid-column:span 2}.gallery .ph.h2{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.8s var(--ease),filter .8s}
+.gallery .ph::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,250,235,.7);opacity:0;transition:opacity .7s var(--ease);pointer-events:none}
+.gallery .ph:hover img,.gallery .ph:focus-visible img{transform:scale(1.05)}
+.gallery .ph:hover::after,.gallery .ph:focus-visible::after{opacity:1}
+@media (max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:10px}}
+.hq .visit{margin-top:clamp(40px,5vw,64px);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 36px;text-align:center}
+.hq address{font-style:normal;font:400 17px/1.7 var(--sans);color:var(--text)}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(252,250,244,.97);display:grid;place-items:center;padding:clamp(16px,4vw,60px)}
+.lb[hidden]{display:none}
+.lb img{max-width:min(1200px,88vw);max-height:84vh;width:auto;height:auto;box-shadow:0 50px 100px -50px rgba(70,52,20,.6)}
+.lb-x{position:absolute;top:18px;right:22px;width:52px;height:52px;border:1px solid var(--gold-2);background:#fff;color:var(--gold);font-size:30px;line-height:1;cursor:pointer}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:56px;border:1px solid var(--gold-2);background:#fff;color:var(--gold);cursor:pointer;display:grid;place-items:center}
+.lb-nav svg{width:22px;height:10px}.lb-p{left:clamp(8px,2vw,28px)}.lb-n{right:clamp(8px,2vw,28px)}
+.lb button:hover{background:var(--gold);color:#fff}
+.reach{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.reach a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border:1px solid var(--gold-soft);color:var(--ink);text-decoration:none;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;background:#fff;transition:border-color .3s,color .3s,background .3s}
+.reach a:hover{border-color:var(--gold);color:var(--gold)}
+.reach svg,.fl svg{width:20px;height:20px;color:var(--gold);flex:none}
+.reach a span{direction:ltr;unicode-bidi:isolate}
+.fl{display:inline-flex;align-items:center;gap:10px;direction:ltr}
+[dir=rtl] .fl{justify-content:flex-end}
+.fl-note{font-size:14px;direction:ltr;unicode-bidi:isolate}
+@media (max-width:620px){.fl{justify-content:center}.reach a{flex:1 1 140px;justify-content:center}}
+/* ---------- footer ---------- */
+footer.end{background:var(--white);border-top:1px solid var(--line);padding:clamp(80px,9vw,130px) 0 40px;position:relative}
+footer.end::before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:var(--gilt)}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:48px;align-items:start}
+@media (max-width:980px){.fgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.fgrid{grid-template-columns:1fr;text-align:center;justify-items:center}}
+footer.end .logo{width:min(230px,60vw)}
+.fcol{display:grid;gap:10px;font-size:15.5px;color:var(--muted);align-content:start}
+.fcol b{font:600 11.5px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.fcol a{color:var(--text);text-decoration:none;transition:color .3s}.fcol a:hover{color:var(--gold)}
+.footbar{margin-top:70px;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#6B6153}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.3s var(--ease),transform 1.3s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv-img{clip-path:inset(0 0 100% 0);transition:clip-path 1.6s var(--ease)}
+.rv-img.in{clip-path:inset(0 0 0 0)}
+
+
+/* ---------- languages ---------- */
+.top .wrap{gap:20px}
+nav.menu{margin-inline-start:auto}
+.lang{position:relative;flex:none}
+.lang select{appearance:none;-webkit-appearance:none;background:transparent;border:1px solid var(--gold-soft);font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding:10px 30px 10px 14px;min-height:44px;cursor:pointer;border-radius:0}
+.lang::after{content:"";position:absolute;inset-inline-end:12px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.lang select:hover{border-color:var(--gold-2)}
+:lang(el),:lang(ru){--caps:"Noto Serif Display","Times New Roman",serif;--serif:"Noto Serif Display",Georgia,serif;--sans:"Noto Sans","Lato",Arial,sans-serif;--script:"Noto Serif Display",serif}
+:lang(el) .script,:lang(ru) .script{font-style:italic;font-weight:300}
+:lang(ar){--caps:"Amiri",serif;--serif:"Amiri",serif;--sans:"Noto Naskh Arabic",Arial,sans-serif;--script:"Amiri",serif}
+:lang(zh){--caps:"Noto Serif SC",serif;--serif:"Noto Serif SC",serif;--sans:"Noto Sans SC",Arial,sans-serif;--script:"Noto Serif SC",serif}
+:lang(ar) *,:lang(zh) *{letter-spacing:0!important}
+:lang(ar) .lede,:lang(zh) .lede,:lang(ar) .interlude p,:lang(zh) .interlude p{font-style:normal}
+:lang(ar) body{line-height:1.95}
+:lang(ar) .caps,:lang(zh) .caps{line-height:1.4}
+:lang(el) .hero h1 .script,:lang(ru) .hero h1 .script,:lang(ar) .hero h1 .script,:lang(zh) :lang(el) .hero h1,:lang(ru) .hero h1{font-size:clamp(38px,4.6vw,70px)}
+:lang(he){--caps:"Frank Ruhl Libre",serif;--serif:"Frank Ruhl Libre",serif;--sans:"Heebo",Arial,sans-serif;--script:"Frank Ruhl Libre",serif}
+:lang(he) *{letter-spacing:0!important}
+:lang(he) .lede,:lang(he) .interlude p{font-style:normal}
+:lang(he) .hero h1 .script,:lang(he) .welcome .w1{font-size:clamp(26px,2.6vw,40px);font-style:normal}
+:lang(he) .welcome .w2,:lang(he) .welcome .w3{font-family:"Marcellus",serif}
+[dir=rtl] .hero .media{inset:0 30% 0 0}
+[dir=rtl] .hero::before{background:linear-gradient(270deg,rgba(255,253,248,1) 0%,rgba(255,253,248,.97) 30%,rgba(255,253,248,.6) 44%,rgba(255,253,248,0) 60%)}
+[dir=rtl] .arrow,[dir=rtl] .lb-nav svg{transform:scaleX(-1)}
+[dir=rtl] .tile:hover .arrow{transform:scaleX(-1) translateX(8px)}
+@media (max-width:900px){[dir=rtl] .hero .media{inset:auto}}
+@media (max-width:860px){.lang select{padding:8px 24px 8px 10px;min-height:40px;font-size:11px;letter-spacing:.06em}.lang::after{inset-inline-end:9px}}
+/* ===== The Royal diamond glint ===== */
+.diamond{position:absolute;z-index:85;width:104px;height:104px;margin:-52px 0 0 -52px;filter:drop-shadow(0 0 10px rgba(245,214,138,.75)) drop-shadow(0 0 2px rgba(160,122,50,.6));pointer-events:none;opacity:0;animation:dia 2.2s cubic-bezier(.3,.6,.2,1) forwards}
+.diamond.xs{width:56px;height:56px;margin:-28px 0 0 -28px;filter:drop-shadow(0 0 6px rgba(245,214,138,.6))}
+.diamond.sm{width:52px;height:52px;margin:-26px 0 0 -26px;animation-delay:.25s}
+.diamond svg{width:100%;height:100%;overflow:visible}
+@keyframes dia{0%{opacity:0;transform:scale(.1) rotate(-45deg)}30%{opacity:1;transform:scale(1.08) rotate(0)}45%{transform:scale(.94) rotate(6deg)}62%{opacity:1;transform:scale(1) rotate(10deg)}100%{opacity:0;transform:scale(.3) rotate(40deg)}}
+
+/* ===== Royal Gold Dust: the brand signature ===== */
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80}
+.intro{position:fixed;inset:0;z-index:70;background:radial-gradient(120% 90% at 50% 45%,#FFFDF8 0%,#F6EFE2 70%,#EFE4D0 100%);display:grid;place-items:center;transition:opacity 1s var(--ease),visibility 1s,transform 1.4s var(--ease);cursor:pointer}
+.intro.out{opacity:0;visibility:hidden;transform:translateY(-2%)}
+.intro::after{content:"";position:absolute;left:50%;top:calc(50% + min(112px,26vw));width:0;height:1px;background:var(--gilt);transform:translateX(-50%);animation:line 1.4s var(--ease) 1.2s forwards}
+@keyframes line{to{width:min(220px,50vw)}}
+.intro .crest{position:relative;width:min(210px,46vw);aspect-ratio:220/216;opacity:0;transform:scale(.92);filter:blur(10px);animation:crest 2s var(--ease) .9s forwards}
+.intro .crest img{width:100%;height:100%}
+.glint{position:absolute;inset:0;-webkit-mask:url("img/mono.png?v=6") center/contain no-repeat;mask:url("img/mono.png?v=6") center/contain no-repeat;background:linear-gradient(110deg,transparent 38%,rgba(255,250,235,.85) 50%,transparent 62%) -150% 0/250% 100% no-repeat;animation:glint 1.8s var(--ease) 2.2s forwards}
+.intro .word{position:absolute;left:0;right:0;top:calc(50% + min(130px,30vw));text-align:center;font:400 12.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:0;animation:spread 1.8s var(--ease) 1.6s forwards}
+@keyframes spread{to{opacity:1;letter-spacing:.62em}}
+@keyframes crest{to{opacity:1;transform:none;filter:none}}
+@keyframes glint{to{background-position:150% 0}}
+.brand::after{content:"";position:absolute;inset:0;-webkit-mask:url("img/goc-h.png?v=6") center/contain no-repeat;mask:url("img/goc-h.png?v=6") center/contain no-repeat;background:linear-gradient(110deg,transparent 40%,rgba(255,250,235,.75) 50%,transparent 60%) -150% 0/250% 100% no-repeat;animation:shine 14s ease-in-out 5s infinite;pointer-events:none}
+@keyframes shine{0%,88%{background-position:-150% 0}100%{background-position:150% 0}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}.brand::after{display:none}.diamond{display:none}.rv,.rv-img{opacity:1;transform:none;clip-path:none}.scroll-cue i{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="intro" id="intro" aria-hidden="true"><div class="crest"><img src="img/mono.png?v=6" alt=""><span class="glint"></span></div><p class="word">Royal Group of Companies</p></div>
+
+<header class="top" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/goc-h.png?v=6" alt="Royal Group of Companies" width="352" height="88"></a>
+    <nav class="menu" aria-label="Main">
+      <a href="#companies" data-t="nav_co">Companies</a>
+      <a href="#hq" class="hide-sm" data-t="nav_hq">Headquarters</a>
+      <a href="#about" class="hide-sm" data-t="nav_ab">About</a>
+      <a href="#contact" class="hide-sm" data-t="nav_ct">Contact</a>
+    </nav>
+    <div class="lang"><label for="langSel" class="sr">Language</label><select id="langSel"></select></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+  <div class="media">
+    <div class="slide on"><img src="img/hq-reception.jpg" alt="Royal Group of Companies reception" fetchpriority="high" style="object-position:50% 62%"></div>
+    <div class="slide"><img src="img/hq-entrance.jpg?v=2" alt="Royal Group of Companies entrance" loading="lazy" style="object-position:45% 45%"></div>
+    <div class="slide"><img src="img/hq-advisor.jpg" alt="Royal Group of Companies executive office" loading="lazy" style="object-position:55% 45%"></div>
+    <div class="slide"><img src="img/hq-meeting.jpg?v=2" alt="Royal Group of Companies meeting room" loading="lazy" style="object-position:45% 50%"></div>
+    <div class="slide"><img src="img/hq-screen.jpg" alt="Royal Group of Companies boardroom" loading="lazy"></div>
+  </div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow" data-t="h_eb">The Art of Luxury Living</span>
+      <h1 id="h1" class="welcome" aria-label="Welcome to Royal Group of Companies"><span class="w1 script" data-t="h_w">Welcome to</span><span class="w2" aria-hidden="true">ROYAL</span><span class="w3" aria-hidden="true">Group of Companies</span></h1>
+      <hr class="rule later">
+      <p class="lede later" data-t="h_lede">We design, build and care for exceptional residences across Athens and the Athens Riviera — from the first sketch to the final key.</p>
+      <div class="actions later">
+        <a class="btn solid" href="#companies" data-t="btn_co">Our companies</a>
+        <a class="btn line" href="#hq" data-t="btn_hq">Our headquarters</a>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#companies" aria-label="Scroll to our companies"><span data-t="cue">Discover</span><i></i></a>
+</section>
+
+<div class="figures">
+  <div class="wrap">
+    <div class="panel">
+      <div class="fig"><b data-count="52">52</b><span data-t="f1">Projects in development</span></div>
+      <div class="fig"><b data-count="2000" data-suffix="+">2,000+</b><span data-t="f2">Units under management</span></div>
+      <div class="fig"><b data-count="220">220</b><span data-t="f3">Professionals</span></div>
+      <div class="fig"><b data-count="5">5</b><span data-t="f4">Specialised companies</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="philo" id="about" aria-labelledby="h-ph">
+  <div class="wrap cols">
+    <div class="text rv">
+      <span class="eyebrow" data-t="ph_eb">Our philosophy</span>
+      <h2 id="h-ph" class="caps" data-t="ph_h2">One group.<br><span class="g">One standard.</span></h2>
+      <hr class="rule">
+      <p class="lede" data-t="ph_lede">Luxury, to us, is not a finish applied at the end. It is a promise kept at every stage.</p>
+      <p data-t="ph_p">Royal Group is one of the largest construction groups in Greece. We are the constructor of our own projects, and our companies cover every stage of a property's life — development and construction, luxury building, architectural visualisation, brokerage and long-term residential management. Every residence reaches international investors through a wide network of trusted partner agents.</p>
+      <span class="sig g script">Royal</span>
+    </div>
+  </div>
+</section>
+
+<section class="companies" id="companies" aria-labelledby="h-co">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow" data-t="co_eb">The Group</span>
+      <h2 id="h-co" class="caps" data-t="co_h2">Our <span class="g">Companies</span></h2>
+      <hr class="rule">
+      <p class="lede" data-t="co_lede">Six houses of excellence. Select a company to visit its world.</p>
+    </div>
+    <div class="tiles">
+      <a class="tile rv" href="#companies" data-pending="1" aria-label="Royal Investments Group – visit website">
+        <img src="img/tile-invest.png?v=7" alt="Royal Investments Group" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+      <a class="tile rv" href="#companies" data-pending="1" aria-label="Living Luxurious – visit website">
+        <img src="img/tile-living.png?v=7" alt="Living Luxurious" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+      <a class="tile rv" href="#companies" data-pending="1" aria-label="Royal Realty Group – visit website">
+        <img src="img/tile-realty.png?v=7" alt="Royal Realty Group" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+      <a class="tile rv" href="#companies" data-pending="1" aria-label="Royal Suites – visit website">
+        <img src="img/tile-suites.png?v=7" alt="Royal Suites" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+      <a class="tile rv" href="#companies" data-pending="1" aria-label="Royal Studio – visit website">
+        <img src="img/tile-studio.png?v=7" alt="Royal Studio" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+      <a class="tile rv" href="https://www.royalgoldenvisa.com" target="_blank" rel="noopener" aria-label="Royal Golden Visa Group – visit website">
+        <img src="img/tile-gv.png?v=7" alt="Royal Golden Visa Group" loading="lazy">
+        <span class="visit"><span data-t="visit">Visit website</span> <svg class="arrow" viewBox="0 0 34 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h33M28 1l5 4-5 4"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="interlude" aria-label="Royal Group">
+  <div class="wrap rv">
+    <img class="mono" src="img/mono.png?v=6" alt="" width="84" height="82">
+    <p data-t="in_p">Built in Greece. <span class="g">Chosen by the world.</span></p>
+    <small data-t="in_s">Athens · Athens Riviera</small>
+  </div>
+</section>
+
+<section class="hq" id="hq" aria-labelledby="h-hq">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow" data-t="hq_eb">Headquarters · Glyfada</span>
+      <h2 id="h-hq" class="caps" data-t="hq_h2">Welcome to <span class="g">Royal</span></h2>
+      <hr class="rule">
+      <p class="lede" data-t="hq_lede">Two floors on the Athens Riviera, designed as carefully as our residences — where every Royal project begins.</p>
+    </div>
+    <div class="gallery">
+      <button type="button" class="ph w2 h2" data-i="0"><img src="img/hq-screen.jpg" alt="Boardroom with the Royal signature" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="1"><img src="img/hq-reception.jpg" alt="Royal Group reception desk" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="2"><img src="img/hq-entrance.jpg?v=8" alt="Entrance with the Royal signature" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="3"><img src="img/hq-office.jpg" alt="Executive office with city view" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="4"><img src="img/hq-coffee.jpg" alt="Coffee bar" loading="lazy"></button>
+      <button type="button" class="ph w2" data-i="5"><img src="img/hq-meeting.jpg?v=8" alt="Glass meeting room" loading="lazy"></button>
+      <button type="button" class="ph w2" data-i="6"><img src="img/hq-boardroom.jpg" alt="Boardroom overlooking Glyfada" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="7"><img src="img/hq-cabinets.jpg" alt="Gallery corridor" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="8"><img src="img/hq-corridor.jpg" alt="Corridor and private offices" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="9"><img src="img/hq-lounge.jpg" alt="Guest lounge" loading="lazy"></button>
+      <button type="button" class="ph h2" data-i="10"><img src="img/hq-wall.jpg" alt="The Royal signature wall" loading="lazy"></button>
+    </div>
+    <div class="visit rv">
+      <address data-t="hq_addr">Napoleontos Zerva 18, 3rd–4th floor · 166 75 Glyfada, Athens, Greece</address>
+      <a class="btn solid" href="mailto:info@royalgroup.gr" data-t="hq_btn">Arrange a visit</a>
+    </div>
+    <div class="reach"><a href="tel:+306936060091" aria-label="+30 693 606 0091"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.3a11 11 0 0 0 6.6 6.6l1.3-2 4 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4.6 5a2 2 0 0 1 2-2z"/></svg><span>+30 693 606 0091</span></a><a href="https://wa.me/306936060091" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.4-2.4l1-1-1-2z"/></svg><span>WhatsApp</span></a><a href="viber://chat?number=%2B306936060091" aria-label="Viber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3c5 0 8 1.8 8 7.3S17 17.6 12 17.6l-3.6 3V17C5 16 4 13.8 4 10.3 4 4.8 7 3 12 3z"/><path d="M12.5 7a3.5 3.5 0 0 1 3.5 3.5M12.5 9.2a1.4 1.4 0 0 1 1.3 1.3"/></svg><span>Viber</span></a><a href="https://t.me/+306936060091" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l9-7"/></svg><span>Telegram</span></a><a href="mailto:info@royalgroup.gr" aria-label="info@royalgroup.gr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg><span>info@royalgroup.gr</span></a></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Headquarters gallery" hidden>
+  <button type="button" class="lb-x" id="lbx" aria-label="Close">&times;</button>
+  <button type="button" class="lb-nav lb-p" id="lbp" aria-label="Previous photo"><svg viewBox="0 0 22 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M22 5H1M6 1L1 5l5 4"/></svg></button>
+  <img id="lbimg" alt="">
+  <button type="button" class="lb-nav lb-n" id="lbn" aria-label="Next photo"><svg viewBox="0 0 22 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 5h21M16 1l5 4-5 4"/></svg></button>
+</div>
+</main>
+
+<footer class="end" id="contact">
+  <div class="wrap">
+    <div class="fgrid">
+      <img class="logo" src="img/goc-v.png?v=6" alt="Royal Group of Companies" width="230" height="194">
+      <div class="fcol"><b data-t="ft_g">The Group</b><a href="#companies">Royal Investments Group</a><a href="#companies">Living Luxurious</a><a href="#companies">Royal Realty Group</a><a href="#companies">Royal Suites</a><a href="#companies">Royal Studio</a><a href="https://www.royalgoldenvisa.com" target="_blank" rel="noopener">Royal Golden Visa Group</a></div>
+      <div class="fcol"><b data-t="ft_hq">Headquarters</b><span data-t="ft_addr">Napoleontos Zerva 18<br>3rd–4th floor<br>166 75 Glyfada, Athens</span></div>
+      <div class="fcol"><b data-t="ft_ct">Contact</b><a class="fl" href="tel:+306936060091"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.3a11 11 0 0 0 6.6 6.6l1.3-2 4 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4.6 5a2 2 0 0 1 2-2z"/></svg>+30 693 606 0091</a><a class="fl" href="https://wa.me/306936060091" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.4-2.4l1-1-1-2z"/></svg>WhatsApp</a><a class="fl" href="viber://chat?number=%2B306936060091"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3c5 0 8 1.8 8 7.3S17 17.6 12 17.6l-3.6 3V17C5 16 4 13.8 4 10.3 4 4.8 7 3 12 3z"/><path d="M12.5 7a3.5 3.5 0 0 1 3.5 3.5M12.5 9.2a1.4 1.4 0 0 1 1.3 1.3"/></svg>Viber</a><a class="fl" href="https://t.me/+306936060091" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l9-7"/></svg>Telegram</a><a class="fl" href="mailto:info@royalgroup.gr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg>info@royalgroup.gr</a><span class="fl-note">WeChat: +30 693 606 0091</span></div>
+    </div>
+    <div class="footbar"><span>© 2026 Royal Group of Companies</span><span data-t="ft_loc">Athens · Greece</span></div>
+  </div>
+</footer>
+
+<script>
+const G=s=>s.replace(/\[([^\]]+)\]/g,'<span class="g">$1</span>');
+const T={
+en:{name:"English",dir:"ltr",
+ h_eb:"The Art of Luxury Living",h_w:"Welcome to",
+ nav_co:"Companies",nav_hq:"Headquarters",nav_ab:"About",nav_ct:"Contact",
+ h_lede:"We design, build and care for exceptional residences across Athens and the Athens Riviera — from the first sketch to the final key.",
+ btn_co:"Our companies",btn_hq:"Our headquarters",cue:"Discover",
+ f1:"Projects in development",f2:"Units under management",f3:"Professionals",f4:"Specialised companies",
+ ph_eb:"Our philosophy",ph_h2:G("One group.<br>[One standard.]"),
+ ph_lede:"Luxury, to us, is not a finish applied at the end. It is a promise kept at every stage.",
+ ph_p:"Royal Group is one of the largest construction groups in Greece. We are the constructor of our own projects, and our companies cover every stage of a property's life — development and construction, luxury building, architectural visualisation, brokerage and long-term residential management. Every residence reaches international investors through a wide network of trusted partner agents.",
+ co_eb:"The Group",co_h2:G("Our [Companies]"),co_lede:"Six houses of excellence. Select a company to visit its world.",visit:"Visit website",
+ in_p:G("Built in Greece. [Chosen by the world.]"),in_s:"Athens · Athens Riviera",
+ hq_eb:"Headquarters · Glyfada",hq_h2:G("Welcome to [Royal]"),
+ hq_lede:"Two floors on the Athens Riviera, designed as carefully as our residences — where every Royal project begins.",
+ hq_addr:"Napoleontos Zerva 18, 3rd–4th floor · 166 75 Glyfada, Athens, Greece",hq_btn:"Arrange a visit",
+ ft_g:"The Group",ft_hq:"Headquarters",ft_ct:"Contact",ft_addr:"Napoleontos Zerva 18<br>3rd–4th floor<br>166 75 Glyfada, Athens",ft_loc:"Athens · Greece"},
+el:{name:"Ελληνικά",dir:"ltr",
+ h_eb:"Η τέχνη της πολυτελούς ζωής",h_w:"Καλώς ήρθατε στη",
+ nav_co:"Εταιρείες",nav_hq:"Έδρα",nav_ab:"Ο Όμιλος",nav_ct:"Επικοινωνία",
+ h_lede:"Σχεδιάζουμε, κατασκευάζουμε και φροντίζουμε εξαιρετικές κατοικίες στην Αθήνα και την Αθηναϊκή Ριβιέρα — από το πρώτο σκίτσο έως την παράδοση των κλειδιών.",
+ btn_co:"Οι εταιρείες μας",btn_hq:"Η έδρα μας",cue:"Ανακαλύψτε",
+ f1:"Έργα σε εξέλιξη",f2:"Ακίνητα υπό διαχείριση",f3:"Επαγγελματίες",f4:"Εξειδικευμένες εταιρείες",
+ ph_eb:"Η φιλοσοφία μας",ph_h2:G("Ένας όμιλος.<br>[Ένα πρότυπο.]"),
+ ph_lede:"Για εμάς, η πολυτέλεια δεν είναι ένα φινίρισμα στο τέλος. Είναι μια υπόσχεση που τηρούμε σε κάθε στάδιο.",
+ ph_p:"Ο Royal Group είναι ένας από τους μεγαλύτερους κατασκευαστικούς ομίλους της Ελλάδας. Είμαστε οι κατασκευαστές των δικών μας έργων, και οι εταιρείες μας καλύπτουν κάθε στάδιο της ζωής ενός ακινήτου — ανάπτυξη και κατασκευή, κατασκευή πολυτελών κατοικιών, αρχιτεκτονικό σχεδιασμό και τρισδιάστατη απεικόνιση, μεσιτεία και μακροχρόνια διαχείριση κατοικιών. Κάθε κατοικία φτάνει σε διεθνείς επενδυτές μέσα από ένα ευρύ δίκτυο αξιόπιστων συνεργατών.",
+ co_eb:"Ο Όμιλος",co_h2:G("Οι [Εταιρείες μας]"),co_lede:"Έξι οίκοι αριστείας. Επιλέξτε μια εταιρεία για να γνωρίσετε τον κόσμο της.",visit:"Επισκεφθείτε το site",
+ in_p:G("Χτισμένο στην Ελλάδα. [Η επιλογή όλου του κόσμου.]"),in_s:"Αθήνα · Αθηναϊκή Ριβιέρα",
+ hq_eb:"Έδρα · Γλυφάδα",hq_h2:G("Καλώς ήρθατε στη [Royal]"),
+ hq_lede:"Δύο όροφοι στην Αθηναϊκή Ριβιέρα, σχεδιασμένοι με την ίδια φροντίδα με τις κατοικίες μας — εκεί όπου ξεκινά κάθε έργο της Royal.",
+ hq_addr:"Ναπολέοντος Ζέρβα 18, 3ος–4ος όροφος · 166 75 Γλυφάδα, Αθήνα",hq_btn:"Κλείστε μια επίσκεψη",
+ ft_g:"Ο Όμιλος",ft_hq:"Έδρα",ft_ct:"Επικοινωνία",ft_addr:"Ναπολέοντος Ζέρβα 18<br>3ος–4ος όροφος<br>166 75 Γλυφάδα, Αθήνα",ft_loc:"Αθήνα · Ελλάδα"},
+ar:{name:"العربية",dir:"rtl",
+ h_eb:"فنّ الحياة الفاخرة",h_w:"مرحبًا بكم في",
+ nav_co:"الشركات",nav_hq:"المقر الرئيسي",nav_ab:"المجموعة",nav_ct:"تواصل معنا",
+ h_lede:"نصمّم ونبني ونرعى مساكن استثنائية في أثينا وعلى الريفييرا الأثينية — من الرسم الأول حتى تسليم المفتاح.",
+ btn_co:"شركاتنا",btn_hq:"مقرّنا الرئيسي",cue:"اكتشف",
+ f1:"مشروعًا قيد التطوير",f2:"وحدة تحت الإدارة",f3:"محترفًا",f4:"شركات متخصصة",
+ ph_eb:"فلسفتنا",ph_h2:G("مجموعة واحدة.<br>[معيار واحد.]"),
+ ph_lede:"الفخامة بالنسبة لنا ليست لمسة أخيرة، بل وعدٌ نفي به في كل مرحلة.",
+ ph_p:"مجموعة رويال من أكبر مجموعات البناء في اليونان. نحن من نبني مشاريعنا بأنفسنا، وتغطي شركاتنا كل مرحلة من حياة العقار — التطوير والبناء، والبناء الفاخر، والتصميم المعماري والتصوير ثلاثي الأبعاد، والوساطة العقارية، والإدارة السكنية طويلة الأمد. ويصل كل مسكن إلى المستثمرين الدوليين عبر شبكة واسعة من الوكلاء الشركاء الموثوقين.",
+ co_eb:"المجموعة",co_h2:G("[شركاتنا]"),co_lede:"ستة بيوت للتميّز. اختر شركة لتكتشف عالمها.",visit:"زيارة الموقع",
+ in_p:G("صُنع في اليونان. [ويختاره العالم.]"),in_s:"أثينا · الريفييرا الأثينية",
+ hq_eb:"المقر الرئيسي · غليفادا",hq_h2:G("مرحبًا بكم في [Royal]"),
+ hq_lede:"طابقان على الريفييرا الأثينية، صُمّما بالعناية ذاتها التي نصمّم بها مساكننا — حيث يبدأ كل مشروع من مشاريع رويال.",
+ hq_addr:"Napoleontos Zerva 18، الطابقان 3–4 · 166 75 غليفادا، أثينا، اليونان",hq_btn:"حدّد موعدًا للزيارة",
+ ft_g:"المجموعة",ft_hq:"المقر الرئيسي",ft_ct:"تواصل معنا",ft_addr:"Napoleontos Zerva 18<br>الطابقان 3–4<br>166 75 غليفادا، أثينا",ft_loc:"أثينا · اليونان"},
+zh:{name:"中文",dir:"ltr",
+ h_eb:"奢华生活的艺术",h_w:"欢迎来到",
+ nav_co:"旗下公司",nav_hq:"集团总部",nav_ab:"集团简介",nav_ct:"联系我们",
+ h_lede:"我们在雅典及雅典里维埃拉设计、建造并悉心管理卓越住宅——从第一张草图到交付钥匙。",
+ btn_co:"旗下公司",btn_hq:"集团总部",cue:"探索",
+ f1:"在建项目",f2:"在管物业",f3:"专业人员",f4:"专业公司",
+ ph_eb:"我们的理念",ph_h2:G("一个集团。<br>[一个标准。]"),
+ ph_lede:"对我们而言，奢华不是最后的点缀，而是在每个环节都兑现的承诺。",
+ ph_p:"Royal Group 是希腊最大的建筑集团之一。我们亲自建造自己的项目，旗下公司覆盖物业生命周期的每一个环节——开发与建造、豪华住宅建造、建筑设计与三维可视化、房地产经纪以及长期住宅管理。每一处住宅都通过值得信赖的广泛合作伙伴网络呈现给国际投资者。",
+ co_eb:"集团",co_h2:G("[旗下公司]"),co_lede:"六大卓越品牌。选择一家公司，进入它的世界。",visit:"访问网站",
+ in_p:G("希腊建造。[世界之选。]"),in_s:"雅典 · 雅典里维埃拉",
+ hq_eb:"集团总部 · 格利法达",hq_h2:G("欢迎来到 [Royal]"),
+ hq_lede:"位于雅典里维埃拉的两层总部，以打造住宅般的匠心精心设计——每一个 Royal 项目都从这里开始。",
+ hq_addr:"Napoleontos Zerva 18，3–4层 · 166 75 格利法达，雅典，希腊",hq_btn:"预约参观",
+ ft_g:"集团",ft_hq:"集团总部",ft_ct:"联系我们",ft_addr:"Napoleontos Zerva 18<br>3–4层<br>166 75 格利法达，雅典",ft_loc:"雅典 · 希腊"},
+ru:{name:"Русский",dir:"ltr",
+ h_eb:"Искусство роскошной жизни",h_w:"Добро пожаловать в",
+ nav_co:"Компании",nav_hq:"Штаб-квартира",nav_ab:"О группе",nav_ct:"Контакты",
+ h_lede:"Мы проектируем, строим и обслуживаем исключительные резиденции в Афинах и на Афинской Ривьере — от первого эскиза до вручения ключей.",
+ btn_co:"Наши компании",btn_hq:"Наша штаб-квартира",cue:"Узнать больше",
+ f1:"Проектов в разработке",f2:"Объектов в управлении",f3:"Специалистов",f4:"Профильных компаний",
+ ph_eb:"Наша философия",ph_h2:G("Одна группа.<br>[Один стандарт.]"),
+ ph_lede:"Для нас роскошь — не финальный штрих, а обещание, которое мы держим на каждом этапе.",
+ ph_p:"Royal Group — одна из крупнейших строительных групп Греции. Мы сами строим свои проекты, а наши компании охватывают каждый этап жизни объекта: девелопмент и строительство, строительство элитной недвижимости, архитектурное проектирование и 3D-визуализацию, брокерские услуги и долгосрочное управление жильём. Каждая резиденция предлагается международным инвесторам через широкую сеть надёжных агентов-партнёров.",
+ co_eb:"Группа",co_h2:G("Наши [компании]"),co_lede:"Шесть домов совершенства. Выберите компанию, чтобы открыть её мир.",visit:"Перейти на сайт",
+ in_p:G("Создано в Греции. [Выбор всего мира.]"),in_s:"Афины · Афинская Ривьера",
+ hq_eb:"Штаб-квартира · Глифада",hq_h2:G("Добро пожаловать в [Royal]"),
+ hq_lede:"Два этажа на Афинской Ривьере, оформленные так же тщательно, как наши резиденции, — здесь начинается каждый проект Royal.",
+ hq_addr:"Наполеонтос Зерва 18, 3–4 этаж · 166 75 Глифада, Афины, Греция",hq_btn:"Запланировать визит",
+ ft_g:"Группа",ft_hq:"Штаб-квартира",ft_ct:"Контакты",ft_addr:"Наполеонтос Зерва 18<br>3–4 этаж<br>166 75 Глифада, Афины",ft_loc:"Афины · Греция"},
+tr:{name:"Türkçe",dir:"ltr",
+ h_eb:"Lüks yaşamın sanatı",h_w:"Hoş Geldiniz",
+ nav_co:"Şirketler",nav_hq:"Genel Merkez",nav_ab:"Grup",nav_ct:"İletişim",
+ h_lede:"Atina ve Atina Rivierası'nda olağanüstü konutlar tasarlıyor, inşa ediyor ve yönetiyoruz — ilk eskizden anahtar teslimine kadar.",
+ btn_co:"Şirketlerimiz",btn_hq:"Genel merkezimiz",cue:"Keşfedin",
+ f1:"Geliştirilen proje",f2:"Yönetilen konut",f3:"Profesyonel",f4:"Uzman şirket",
+ ph_eb:"Felsefemiz",ph_h2:G("Tek grup.<br>[Tek standart.]"),
+ ph_lede:"Bizim için lüks, en sonda eklenen bir dokunuş değil; her aşamada tutulan bir sözdür.",
+ ph_p:"Royal Group, Yunanistan'ın en büyük inşaat gruplarından biridir. Kendi projelerimizin müteahhidiyiz ve şirketlerimiz bir gayrimenkulün yaşamının her aşamasını kapsar — geliştirme ve inşaat, lüks yapı, mimari tasarım ve 3D görselleştirme, gayrimenkul danışmanlığı ve uzun vadeli konut yönetimi. Her konut, geniş ve güvenilir iş ortağı ağımız aracılığıyla uluslararası yatırımcılara ulaşır.",
+ co_eb:"Grup",co_h2:G("[Şirketlerimiz]"),co_lede:"Altı mükemmellik markası. Dünyasını keşfetmek için bir şirket seçin.",visit:"Web sitesini ziyaret edin",
+ in_p:G("Yunanistan'da inşa edildi. [Dünyanın tercihi.]"),in_s:"Atina · Atina Rivierası",
+ hq_eb:"Genel Merkez · Glyfada",hq_h2:G("[Royal]'e Hoş Geldiniz"),
+ hq_lede:"Atina Rivierası'nda, konutlarımız kadar özenle tasarlanmış iki kat — her Royal projesinin başladığı yer.",
+ hq_addr:"Napoleontos Zerva 18, 3.–4. kat · 166 75 Glyfada, Atina, Yunanistan",hq_btn:"Ziyaret planlayın",
+ ft_g:"Grup",ft_hq:"Genel Merkez",ft_ct:"İletişim",ft_addr:"Napoleontos Zerva 18<br>3.–4. kat<br>166 75 Glyfada, Atina",ft_loc:"Atina · Yunanistan"},
+fr:{name:"Français",dir:"ltr",
+ h_eb:"L’art de vivre d’exception",h_w:"Bienvenue chez",
+ nav_co:"Sociétés",nav_hq:"Siège",nav_ab:"Le Groupe",nav_ct:"Contact",
+ h_lede:"Nous concevons, construisons et entretenons des résidences d’exception à Athènes et sur la Riviera athénienne — de la première esquisse à la remise des clés.",
+ btn_co:"Nos sociétés",btn_hq:"Notre siège",cue:"Découvrir",
+ f1:"Projets en développement",f2:"Biens sous gestion",f3:"Professionnels",f4:"Sociétés spécialisées",
+ ph_eb:"Notre philosophie",ph_h2:G("Un groupe.<br>[Une exigence.]"),
+ ph_lede:"Pour nous, le luxe n’est pas une finition apportée à la fin. C’est une promesse tenue à chaque étape.",
+ ph_p:"Royal Group est l’un des plus grands groupes de construction de Grèce. Nous construisons nos propres projets, et nos sociétés couvrent chaque étape de la vie d’un bien — développement et construction, construction de prestige, architecture et visualisation 3D, transaction immobilière et gestion résidentielle à long terme. Chaque résidence est proposée aux investisseurs internationaux à travers un vaste réseau d’agents partenaires de confiance.",
+ co_eb:"Le Groupe",co_h2:G("Nos [Sociétés]"),co_lede:"Six maisons d’excellence. Choisissez une société pour découvrir son univers.",visit:"Visiter le site",
+ in_p:G("Bâti en Grèce. [Choisi par le monde entier.]"),in_s:"Athènes · Riviera athénienne",
+ hq_eb:"Siège · Glyfada",hq_h2:G("Bienvenue chez [Royal]"),
+ hq_lede:"Deux étages sur la Riviera athénienne, conçus avec le même soin que nos résidences — là où commence chaque projet Royal.",
+ hq_addr:"Napoleontos Zerva 18, 3e–4e étage · 166 75 Glyfada, Athènes, Grèce",hq_btn:"Organiser une visite",
+ ft_g:"Le Groupe",ft_hq:"Siège",ft_ct:"Contact",ft_addr:"Napoleontos Zerva 18<br>3e–4e étage<br>166 75 Glyfada, Athènes",ft_loc:"Athènes · Grèce"},
+de:{name:"Deutsch",dir:"ltr",
+ h_eb:"Die Kunst des luxuriösen Wohnens",h_w:"Willkommen bei",
+ nav_co:"Unternehmen",nav_hq:"Hauptsitz",nav_ab:"Über uns",nav_ct:"Kontakt",
+ h_lede:"Wir planen, bauen und betreuen außergewöhnliche Residenzen in Athen und an der Athener Riviera – vom ersten Entwurf bis zur Schlüsselübergabe.",
+ btn_co:"Unsere Unternehmen",btn_hq:"Unser Hauptsitz",cue:"Entdecken",
+ f1:"Projekte in Entwicklung",f2:"Einheiten in Verwaltung",f3:"Fachleute",f4:"Spezialisierte Unternehmen",
+ ph_eb:"Unsere Philosophie",ph_h2:G("Eine Gruppe.<br>[Ein Anspruch.]"),
+ ph_lede:"Luxus ist für uns kein Finish, das am Ende aufgetragen wird. Er ist ein Versprechen, das wir in jeder Phase halten.",
+ ph_p:"Die Royal Group ist eine der größten Baugruppen Griechenlands. Wir bauen unsere Projekte selbst, und unsere Unternehmen decken jede Phase im Leben einer Immobilie ab – Projektentwicklung und Bau, Luxusbau, Architektur und 3D-Visualisierung, Immobilienvermittlung sowie langfristige Wohnungsverwaltung. Jede Residenz erreicht internationale Investoren über ein breites Netzwerk vertrauenswürdiger Partneragenturen.",
+ co_eb:"Die Gruppe",co_h2:G("Unsere [Unternehmen]"),co_lede:"Sechs Häuser der Exzellenz. Wählen Sie ein Unternehmen, um seine Welt zu entdecken.",visit:"Website besuchen",
+ in_p:G("Gebaut in Griechenland. [Von der Welt gewählt.]"),in_s:"Athen · Athener Riviera",
+ hq_eb:"Hauptsitz · Glyfada",hq_h2:G("Willkommen bei [Royal]"),
+ hq_lede:"Zwei Etagen an der Athener Riviera, so sorgfältig gestaltet wie unsere Residenzen – hier beginnt jedes Royal-Projekt.",
+ hq_addr:"Napoleontos Zerva 18, 3.–4. Etage · 166 75 Glyfada, Athen, Griechenland",hq_btn:"Besuch vereinbaren",
+ ft_g:"Die Gruppe",ft_hq:"Hauptsitz",ft_ct:"Kontakt",ft_addr:"Napoleontos Zerva 18<br>3.–4. Etage<br>166 75 Glyfada, Athen",ft_loc:"Athen · Griechenland"},
+he:{name:"עברית",dir:"rtl",
+ h_eb:"אמנות החיים היוקרתיים",h_w:"ברוכים הבאים ל־",
+ nav_co:"החברות",nav_hq:"המטה",nav_ab:"הקבוצה",nav_ct:"צור קשר",
+ h_lede:"אנו מתכננים, בונים ומטפלים במגורים יוצאי דופן באתונה ובריביירה האתונאית — מהסקיצה הראשונה ועד מסירת המפתח.",
+ btn_co:"החברות שלנו",btn_hq:"המטה שלנו",cue:"גלו עוד",
+ f1:"פרויקטים בפיתוח",f2:"יחידות בניהול",f3:"אנשי מקצוע",f4:"חברות מתמחות",
+ ph_eb:"הפילוסופיה שלנו",ph_h2:G("קבוצה אחת.<br>[סטנדרט אחד.]"),
+ ph_lede:"עבורנו, יוקרה אינה גימור שמוסיפים בסוף. זו הבטחה שאנו מקיימים בכל שלב.",
+ ph_p:"Royal Group היא אחת מקבוצות הבנייה הגדולות ביוון. אנו הקבלנים של הפרויקטים שלנו, והחברות שלנו מכסות כל שלב בחיי הנכס — ייזום ובנייה, בניית יוקרה, אדריכלות והדמיות תלת־ממד, תיווך נדל״ן וניהול מגורים לטווח ארוך. כל דירה מגיעה למשקיעים בינלאומיים באמצעות רשת רחבה של סוכנים שותפים אמינים.",
+ co_eb:"הקבוצה",co_h2:G("[החברות שלנו]"),co_lede:"שישה בתים של מצוינות. בחרו חברה כדי להיכנס לעולם שלה.",visit:"לאתר החברה",
+ in_p:G("נבנה ביוון. [נבחר על ידי העולם.]"),in_s:"אתונה · הריביירה האתונאית",
+ hq_eb:"המטה · גליפדה",hq_h2:G("ברוכים הבאים ל־[Royal]"),
+ hq_lede:"שתי קומות על הריביירה האתונאית, שעוצבו באותה הקפדה כמו המגורים שלנו — כאן מתחיל כל פרויקט של Royal.",
+ hq_addr:"Napoleontos Zerva 18, קומות 3–4 · 166 75 גליפדה, אתונה, יוון",hq_btn:"תאמו ביקור",
+ ft_g:"הקבוצה",ft_hq:"המטה",ft_ct:"צור קשר",ft_addr:"Napoleontos Zerva 18<br>קומות 3–4<br>166 75 גליפדה, אתונה",ft_loc:"אתונה · יוון"}
+};
+(()=>{
+  const sel=document.getElementById("langSel");
+  sel.innerHTML=Object.keys(T).map(k=>`<option value="${k}">${T[k].name}</option>`).join("");
+  const apply=code=>{
+    const L=T[code]||T.en;const h=document.documentElement;h.lang=code;h.dir=L.dir;
+    document.querySelectorAll("[data-t]").forEach(el=>{const v=L[el.dataset.t];if(v!=null)el.innerHTML=v});
+    {const h1=document.getElementById("h1");if(h1)h1.setAttribute("aria-label",L.h_w+" Royal Group of Companies")}
+    document.querySelectorAll(".tile").forEach(a=>{const n=a.querySelector("img").alt;a.setAttribute("aria-label",n+" – "+L.visit)});
+    sel.value=code;try{localStorage.setItem("rg-lang",code)}catch(e){}
+    const u=new URL(location.href);if(code==="en")u.searchParams.delete("lang");else u.searchParams.set("lang",code);try{history.replaceState(null,"",u)}catch(e){}
+  };
+  let code="en";
+  try{const q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("rg-lang");
+    if(q&&T[q])code=q;else if(s&&T[s])code=s;else{const n=(navigator.language||"en").slice(0,2);if(T[n])code=n}}catch(e){}
+  if(code!=="en")apply(code);else sel.value="en";
+  sel.addEventListener("change",e=>apply(e.target.value));
+})();
+
+</script>
+<script>
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* header state */
+const hdr=document.getElementById("hdr");addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>30),{passive:true});
+
+
+
+/* reveal on scroll */
+(()=>{const els=document.querySelectorAll(".rv,.rv-img");if(calm||!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return}
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.14,rootMargin:"0px 0px -6% 0px"});els.forEach(e=>io.observe(e))})();
+
+/* counters */
+(()=>{const els=document.querySelectorAll("[data-count]");if(calm||!("IntersectionObserver" in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,to=+el.dataset.count,suf=el.dataset.suffix||"",t0=performance.now(),d=1800;
+    const step=t=>{const q=Math.min(1,(t-t0)/d),e=1-Math.pow(1-q,3);el.textContent=Math.round(to*e).toLocaleString("en-US")+(q===1?suf:"");if(q<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+  els.forEach(e=>io.observe(e))})();
+
+/* welcome title: letters arrive one by one, then the diamond */
+(()=>{const h=document.querySelector(".welcome"),hero=document.querySelector(".hero");if(!h)return;
+  const split=el=>{const txt=el.textContent;el.textContent="";[...txt].forEach(c=>{const s=document.createElement("span");s.className="ch";s.textContent=c===" "?"\u00a0":c;el.appendChild(s)})};
+  split(h.querySelector(".w2"));split(h.querySelector(".w3"));
+  const sizeFoil=()=>h.querySelectorAll(".w2,.w3").forEach(w=>{const W=w.getBoundingClientRect().width,L=w.getBoundingClientRect().left;w.querySelectorAll(".ch").forEach(c=>{c.style.backgroundSize=W+"px 100%";c.style.backgroundPosition=(L-c.getBoundingClientRect().left)+"px 0"})});
+  sizeFoil();addEventListener("resize",sizeFoil);if(document.fonts)document.fonts.ready.then(sizeFoil);
+  if(calm)return;
+  h.classList.add("anim");hero.classList.add("wait");
+  let seen=false;try{seen=sessionStorage.getItem("rg-intro")}catch(e){}
+  const start=seen?350:3900;
+  setTimeout(()=>{h.classList.add("go");const chs=[...h.querySelectorAll(".ch")];
+    chs.forEach((c,i)=>setTimeout(()=>c.classList.add("in"),500+i*(i<5?170:55)));
+    const end=500+4*170+(chs.length-5)*55+700;
+    setTimeout(()=>{hero.classList.remove("wait");const l=h.querySelector(".w2 .ch:last-child").getBoundingClientRect();
+      if(window.diamondAt)diamondAt(l.right+scrollX-4,l.top+l.height*.18+scrollY);
+      if(window.rgBurst)rgBurst(l.left+l.width/2,l.top+l.height*.3)},end)},start)})();
+
+/* hero slideshow: reception → entrance → executive office → meeting room → boardroom */
+(()=>{const s=[...document.querySelectorAll(".hero .slide")];if(s.length<2||calm)return;let i=0;
+  setInterval(()=>{if(document.hidden)return;s[i].classList.remove("on");i=(i+1)%s.length;s[i].classList.add("on")},7000)})();
+
+/* headquarters gallery lightbox */
+(()=>{const ph=[...document.querySelectorAll(".gallery .ph")],lb=document.getElementById("lb"),im=document.getElementById("lbimg");let i=0,last=null;
+  const show=n=>{i=(n+ph.length)%ph.length;const s=ph[i].querySelector("img");im.src=s.src;im.alt=s.alt};
+  const open=n=>{last=document.activeElement;show(n);lb.hidden=false;document.body.style.overflow="hidden";document.getElementById("lbx").focus()};
+  const close=()=>{lb.hidden=true;document.body.style.overflow="";if(last)last.focus()};
+  ph.forEach((b,n)=>b.addEventListener("click",()=>open(n)));
+  document.getElementById("lbx").addEventListener("click",close);
+  document.getElementById("lbp").addEventListener("click",()=>show(i-1));
+  document.getElementById("lbn").addEventListener("click",()=>show(i+1));
+  lb.addEventListener("click",e=>{if(e.target===lb)close()});
+  lb.addEventListener("keydown",e=>{if(e.key==="Escape")close();if(e.key==="ArrowLeft")show(i-1);if(e.key==="ArrowRight")show(i+1)});
+})();
+
+/* company links not yet connected stay on the page */
+document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
+
+/* ---------- The Royal diamond: one glint, at a few chosen moments ---------- */
+const DIA='<svg viewBox="-50 -50 100 100" aria-hidden="true"><defs><radialGradient id="dg"><stop offset="0" stop-color="#fffaf0"/><stop offset=".35" stop-color="#FFF6DA" stop-opacity=".55"/><stop offset="1" stop-color="#C9993C" stop-opacity="0"/></radialGradient><linearGradient id="dr" x1="0" y1="-1" x2="0" y2="1"><stop offset="0" stop-color="#C9993C" stop-opacity="0"/><stop offset=".36" stop-color="#F5DA8A"/><stop offset=".5" stop-color="#fffdf6"/><stop offset=".64" stop-color="#F5DA8A"/><stop offset="1" stop-color="#C9993C" stop-opacity="0"/></linearGradient></defs><circle r="22" fill="url(#dg)"/><path d="M0-48C2-8 8-2 48 0C8 2 2 8 0 48C-2 8-8 2-48 0C-8-2-2-8 0-48Z" fill="url(#dr)"/><path d="M0-22C1-3 3-1 22 0C3 1 1 3 0 22C-1 3-3 1-22 0C-3-1-1-3 0-22Z" fill="#fffdf6" transform="rotate(45)" opacity=".7"/><circle r="2.6" fill="#fff"/></svg>';
+function diamondAt(x,y,small){if(calm)return;if(!(x-scrollX>64&&x-scrollX<innerWidth-64))return;const d=document.createElement("span");d.className="diamond"+(small?" xs":"");d.innerHTML=DIA;d.style.left=x+"px";d.style.top=y+"px";document.body.appendChild(d);setTimeout(()=>d.remove(),2600);if(small)return;const t=document.createElement("span");t.className="diamond sm";t.innerHTML=DIA;t.style.left=(x+22)+"px";t.style.top=(y+20)+"px";document.body.appendChild(t);setTimeout(()=>t.remove(),2800)}
+function lastCharPoint(el){const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n,t=null;while(n=w.nextNode())if(n.textContent.trim())t=n;if(!t)return null;
+  const txt=t.textContent.replace(/\s+$/,""),r=document.createRange();r.setStart(t,Math.max(0,txt.length-1));r.setEnd(t,txt.length);const b=r.getBoundingClientRect();
+  return{x:b.right+scrollX,y:b.top+b.height*.22+scrollY}}
+(()=>{if(calm||!("IntersectionObserver" in window))return;
+  const spots=[...document.querySelectorAll(".philo h2 .g, .interlude p .g, .hq h2 .g, footer.end .logo")];
+  const dio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;dio.unobserve(en.target);const el=en.target;
+    setTimeout(()=>{let pt;if(el.matches("img")){const b=el.getBoundingClientRect();pt={x:b.left+b.width*.8+scrollX,y:b.top+b.height*.07+scrollY}}else pt=lastCharPoint(el);if(pt)diamondAt(pt.x,pt.y,el.matches(".interlude p"))},el.closest(".hero")?4300:800)}),{threshold:.8});
+  spots.forEach(s=>dio.observe(s))})();
+
+/* ---------- Royal Gold Dust: one light, many sparks ---------- */
+(()=>{
+  const cv=document.getElementById("dust"),cx=cv.getContext("2d"),intro=document.getElementById("intro");
+  const fine=matchMedia("(pointer:fine)").matches;
+  let W,H,dpr,parts=[],run=false;
+  const fit=()=>{dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};fit();addEventListener("resize",fit);
+  const sprite=(()=>{const c=document.createElement("canvas"),g=c.getContext("2d");c.width=c.height=64;const r=g.createRadialGradient(32,32,0,32,32,32);
+    r.addColorStop(0,"rgba(255,246,214,1)");r.addColorStop(.16,"rgba(245,214,138,.95)");r.addColorStop(.38,"rgba(190,145,60,.45)");r.addColorStop(1,"rgba(165,120,40,0)");g.fillStyle=r;g.fillRect(0,0,64,64);return c})();
+  const add=(x,y,o={})=>{parts.push({x,y,vx:o.vx??(Math.random()-.5)*.6,vy:o.vy??(Math.random()-.5)*.6-.15,g:o.g??.012,life:0,max:o.max??(50+Math.random()*50),
+    size:o.size??(2+Math.random()*4),tx:o.tx,ty:o.ty,spin:Math.random()*6});if(!run){run=true;requestAnimationFrame(tick)}};
+  function tick(){
+    cx.clearRect(0,0,W,H);
+    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.life++;
+      if(p.tx!=null){p.x+=(p.tx-p.x)*.035;p.y+=(p.ty-p.y)*.035}else{p.vy+=p.g;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy}
+      const k=p.life/p.max,a=k<.15?k/.15:1-((k-.15)/.85),tw=.65+.35*Math.sin(p.life*.35+p.spin);
+      if(k>=1){parts.splice(i,1);continue}
+      const s=p.size*(1+.3*tw);cx.globalAlpha=Math.max(0,a*tw);cx.drawImage(sprite,p.x-s*3,p.y-s*3,s*6,s*6)}
+    cx.globalAlpha=1;
+    if(parts.length){requestAnimationFrame(tick)}else{run=false;cx.clearRect(0,0,W,H)}
+  }
+  if(calm){intro.remove();return}
+
+  // 1. the arrival: gold dust gathers into the crest, once per visit
+  let seen=false;try{seen=sessionStorage.getItem("rg-intro")}catch(e){}
+  const leave=()=>{if(intro.classList.contains("out"))return;intro.classList.add("out");setTimeout(()=>intro.remove(),1100);try{sessionStorage.setItem("rg-intro",1)}catch(e){}};
+  if(seen){intro.remove()}else{
+    setTimeout(()=>{const b=intro.querySelector(".crest").getBoundingClientRect(),cxm=b.left+b.width/2,cym=b.top+b.height/2;
+      for(let i=0;i<110;i++){const a=Math.random()*Math.PI*2,d=Math.max(W,H)*(.22+Math.random()*.3);
+        add(cxm+Math.cos(a)*d,cym+Math.sin(a)*d,{tx:cxm+(Math.random()-.5)*b.width*.7,ty:cym+(Math.random()-.5)*b.height*.7,max:85+Math.random()*30,size:.7+Math.random()*1.6})}},120);
+    setTimeout(()=>{const b=intro.querySelector(".crest").getBoundingClientRect();diamondAt(b.left+b.width*.83+scrollX,b.top+b.height*.12+scrollY)},2500);
+    setTimeout(leave,3600);intro.addEventListener("click",leave);
+  }
+  window.rgBurst=(x,y)=>{for(let i=0;i<26;i++){const a=Math.random()*Math.PI*2,v=.6+Math.random()*1.6;add(x,y,{vx:Math.cos(a)*v,vy:Math.sin(a)*v-.4,g:.01,max:60+Math.random()*40,size:.8+Math.random()*1.6})}};
+  // 2. gilded buttons and company pictures sparkle softly when touched
+  document.addEventListener(fine?"mouseover":"pointerdown",e=>{const el=e.target.closest(".btn.solid, .tile");if(!el||(fine&&el.contains(e.relatedTarget)))return;
+    const b=el.getBoundingClientRect(),isBtn=el.matches(".btn"),n=isBtn?7:6;
+    for(let i=0;i<n;i++)add(b.left+b.width*(.08+Math.random()*.84),isBtn?b.top+b.height*(.15+Math.random()*.7):b.top+b.height*(.05+Math.random()*.25),{vx:(Math.random()-.5)*.3,vy:-.15-Math.random()*.35,g:-.002,max:50+Math.random()*30,size:.8+Math.random()*1.3})});
+})();
+</script>
+</body>
+</html>
